@@ -1,0 +1,14 @@
+-- Create Database for Chocolate Sales --
+CREATE DATABASE ChocolateSales;
+
+USE ChocolateSales;
+
+-- Create Table for Chocolate Products --
+CREATE TABLE ChocolateProducts (
+    SalesPerson VARCHAR(255), 
+    Country VARCHAR(255),
+    Product VARCHAR(255),
+    DateSales DATE,
+    AmountSold INT,
+    BoxesShipped INT
+);
